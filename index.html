@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sean Turner — Software Engineer</title>
+  <meta name="description" content="Sean Turner — software engineer. Selected work, experience, and the human behind the code." />
+  <meta property="og:title" content="Sean Turner — Software Engineer" />
+  <meta property="og:description" content="Selected work, experience, and the human behind the code." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#top" class="brand" id="brand">Sean Turner<span class="sq"></span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#beyond">Beyond code</a>
+        <a href="#contact">Say hi</a>
+      </nav>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-hello reveal"><span class="wave"></span><span class="mono" id="hero-kicker">Software Engineer</span></div>
+        <h1 class="reveal" id="hero-name">Sean.</h1>
+        <p class="hero-headline reveal" id="hero-headline"></p>
+        <div class="hero-tags reveal" id="hero-tags"></div>
+        <div class="hero-intro reveal" id="hero-intro"></div>
+        <div class="hero-actions reveal">
+          <a href="#work" class="btn btn-solid">See my work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+          </a>
+          <a href="#" class="btn btn-ghost" id="hero-resume" style="display:none">Résumé</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="marker">Portfolio</div><h2>Selected work</h2></div>
+          <div class="count" id="work-count"></div>
+        </div>
+        <div class="work" id="work-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="marker">Career</div><h2>Experience</h2></div>
+          <div class="count" id="exp-count"></div>
+        </div>
+        <div class="exp-list" id="exp-list"></div>
+      </div>
+    </section>
+
+    <!-- Beyond code (personality) -->
+    <section class="section band" id="beyond">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="marker">The human behind the code</div><h2>Beyond code</h2></div>
+        </div>
+        <p class="beyond-lead reveal">Good engineers are shaped by more than their editors. Here's the stuff that fills the rest of my life — the films I rewatch, the shows I overquote, the food I chase, and how I spend my weekends.</p>
+      </div>
+    </section>
+
+    <!-- Movies -->
+    <section class="section" id="movies">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="marker">Now showing</div><h2>Favorite films</h2></div>
+          <div class="count" id="movies-count"></div>
+        </div>
+        <div class="cards" id="movies-grid"></div>
+      </div>
+    </section>
+
+    <!-- Shows -->
+    <section class="section" id="shows">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="marker">On repeat</div><h2>Favorite shows</h2></div>
+          <div class="count" id="shows-count"></div>
+        </div>
+        <div class="cards" id="shows-grid"></div>
+      </div>
+    </section>
+
+    <!-- Food (inverted band) -->
+    <section class="section band" id="food">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="marker">Always hungry</div><h2>Food I love</h2></div>
+          <div class="count" id="food-count"></div>
+        </div>
+        <div class="menu" id="food-menu"></div>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section class="section" id="hobbies">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="marker">Off the clock</div><h2>Hobbies</h2></div>
+          <div class="count" id="hobbies-count"></div>
+        </div>
+        <div class="blocks" id="hobbies-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="reveal">
+          <div class="marker mono" style="color:var(--green-deep);margin-bottom:14px">// Say hi</div>
+          <h2>Let's build something — <span class="hl">or just talk movies.</span></h2>
+          <p class="contact-sub">Want to talk shop, compare notes on a great film, or trade a recipe? My inbox is always open.</p>
+          <a href="#" class="contact-email" id="contact-email">
+            <span id="contact-email-text">you@example.com</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+          <div class="contact-more" id="contact-more"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span class="mono" id="footer-copy">© Sean Turner</span>
+      <span class="mono" style="color:var(--ink-dim)">Made with green tea &amp; good taste.</span>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
